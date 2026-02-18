@@ -23,11 +23,11 @@ jobs:
         with:
           node-version: '18'
 
-      - name: Install HTML Validator
-        run: npm install -g html-validator-cli
+      - name: Install HTMLHint
+        run: npm install -g htmlhint
 
       - name: Validate HTML
-        run: html-validator --file=index.html
+        run: htmlhint index.html
 
       - name: Check Broken Links
         run: npx linkinator index.html
